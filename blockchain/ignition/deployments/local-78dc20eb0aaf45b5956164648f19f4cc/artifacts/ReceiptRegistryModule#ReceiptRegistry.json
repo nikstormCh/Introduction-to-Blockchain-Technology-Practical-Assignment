@@ -1,0 +1,104 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "ReceiptRegistry",
+  "sourceName": "contracts/ReceiptRegistry.sol",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "publisherAddress",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidPublisher",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "UnauthorizedPublisher",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "receiptHash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "ReceiptRegistered",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "receiptHash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "contains",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "publisher",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "receiptHash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "register",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x60a0604052348015600e575f5ffd5b50604051610268380380610268833981016040819052602b916061565b6001600160a01b0381166051576040516314757fcb60e11b815260040160405180910390fd5b6001600160a01b0316608052608c565b5f602082840312156070575f5ffd5b81516001600160a01b03811681146085575f5ffd5b9392505050565b6080516101bf6100a95f395f8181607f015260d901526101bf5ff3fe608060405234801561000f575f5ffd5b506004361061003f575f3560e01c80631d1a696d146100435780638c72c54e1461007a578063e1fa8e84146100b9575b5f5ffd5b610065610051366004610172565b5f9081526020819052604090205460ff1690565b60405190151581526020015b60405180910390f35b6100a17f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b039091168152602001610071565b6100cc6100c7366004610172565b6100ce565b005b336001600160a01b037f000000000000000000000000000000000000000000000000000000000000000016146101175760405163988033d960e01b815260040160405180910390fd5b5f8181526020819052604090205460ff16156101305750565b5f81815260208190526040808220805460ff191660011790555182917faa4d167d637119f7afba1cfe74d04a76902704dd3a975282b3d2650b83cfa52091a250565b5f60208284031215610182575f5ffd5b503591905056fea26469706673582212200023e23cb41f85d59b939317eaffb659e6f7a45cfafde5f2801fdb91e67cab7864736f6c63430008220033",
+  "deployedBytecode": "0x608060405234801561000f575f5ffd5b506004361061003f575f3560e01c80631d1a696d146100435780638c72c54e1461007a578063e1fa8e84146100b9575b5f5ffd5b610065610051366004610172565b5f9081526020819052604090205460ff1690565b60405190151581526020015b60405180910390f35b6100a17f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b039091168152602001610071565b6100cc6100c7366004610172565b6100ce565b005b336001600160a01b037f000000000000000000000000000000000000000000000000000000000000000016146101175760405163988033d960e01b815260040160405180910390fd5b5f8181526020819052604090205460ff16156101305750565b5f81815260208190526040808220805460ff191660011790555182917faa4d167d637119f7afba1cfe74d04a76902704dd3a975282b3d2650b83cfa52091a250565b5f60208284031215610182575f5ffd5b503591905056fea26469706673582212200023e23cb41f85d59b939317eaffb659e6f7a45cfafde5f2801fdb91e67cab7864736f6c63430008220033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {
+    "3": [
+      {
+        "length": 32,
+        "start": 127
+      },
+      {
+        "length": 32,
+        "start": 217
+      }
+    ]
+  },
+  "inputSourceName": "project/contracts/ReceiptRegistry.sol",
+  "buildInfoId": "solc-0_8_34-80b6e89f134edd2527578e7bbbdd802526a8a3fb"
+}

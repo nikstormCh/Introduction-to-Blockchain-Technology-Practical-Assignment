@@ -1,0 +1,49 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_34-80b6e89f134edd2527578e7bbbdd802526a8a3fb",
+  "solcVersion": "0.8.34",
+  "solcLongVersion": "0.8.34+commit.80d5c536",
+  "compilerType": "solc",
+  "toolVersions": {
+    "hardhat": "3.21.2"
+  },
+  "userSourceNameMap": {
+    "contracts/ReceiptRegistry.sol": "project/contracts/ReceiptRegistry.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "osaka",
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode.linkReferences",
+            "evm.bytecode.object",
+            "evm.bytecode.opcodes",
+            "evm.bytecode.sourceMap",
+            "evm.deployedBytecode.immutableReferences",
+            "evm.deployedBytecode.linkReferences",
+            "evm.deployedBytecode.object",
+            "evm.deployedBytecode.opcodes",
+            "evm.deployedBytecode.sourceMap",
+            "evm.methodIdentifiers"
+          ]
+        }
+      },
+      "remappings": []
+    },
+    "sources": {
+      "project/contracts/ReceiptRegistry.sol": {
+        "content": "// SPDX-License-Identifier: UNLICENSED\r\npragma solidity ^0.8.34;\r\n\r\ncontract ReceiptRegistry {\r\n  address public immutable publisher;\r\n  mapping(bytes32 => bool) private registered;\r\n\r\n  error InvalidPublisher();\r\n  error UnauthorizedPublisher();\r\n  event ReceiptRegistered(bytes32 indexed receiptHash);\r\n\r\n  constructor(address publisherAddress) {\r\n    if (publisherAddress == address(0)) revert InvalidPublisher();\r\n    publisher = publisherAddress;\r\n  }\r\n\r\n  function register(bytes32 receiptHash) external {\r\n    if (msg.sender != publisher) revert UnauthorizedPublisher();\r\n    if (registered[receiptHash]) return;\r\n\r\n    registered[receiptHash] = true;\r\n    emit ReceiptRegistered(receiptHash);\r\n  }\r\n\r\n  function contains(bytes32 receiptHash) external view returns (bool) {\r\n    return registered[receiptHash];\r\n  }\r\n}\r\n"
+      }
+    }
+  }
+}
