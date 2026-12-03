@@ -39,6 +39,9 @@ class PostgresEvidenceRestartTest {
     @Autowired
     private AcceptedRequestEvidenceRepository evidenceRepository;
 
+    @Autowired
+    private BlockchainSubmissionRepository submissionRepository;
+
     @Test
     @EnabledIfEnvironmentVariable(named = "PROOF_RESTART_PHASE", matches = "write")
     void saveOriginalEvidenceAndCheckTransactionBoundaries() throws Exception {
@@ -67,6 +70,16 @@ class PostgresEvidenceRestartTest {
         assertTrue(evidenceRepository.findAcceptedRequestEvidence(requestForRollback.acceptedRequestId()).isEmpty());
         assertEquals(receipt, evidenceRepository.findAcceptedRequestEvidence(request.acceptedRequestId())
                 .orElseThrow().signedReceipt());
+
+        var failedRequest = commitmentService.commit(List.of(new InputMessage(MessageRole.USER, "Stored submission failure")));
+        evidenceRepository.saveAcceptedRequestEvidence(new AcceptedRequestEvidence(failedRequest,
+                receiptIssuer.issueSignedReceipt(failedRequest, "test-model")));
+        assertTrue(submissionRepository.beginSubmission(failedRequest.acceptedRequestId()));
+        submissionRepository.recordOutcome(failedRequest.acceptedRequestId(),
+                new ee.ut.proofofprompt.proof_of_prompt.blockchain.BlockchainSubmissionOutcome(
+                        ee.ut.proofofprompt.proof_of_prompt.blockchain.BlockchainSubmissionOutcome.Status.FAILED,
+                        null, "Node offline", false));
+        Files.writeString(checkpointDirectory.resolve("failed-submission-id"), failedRequest.acceptedRequestId().toString());
 
         // Only public expectations cross the restart outside the database.
         Files.writeString(checkpointDirectory.resolve("request-id"), request.acceptedRequestId().toString());
@@ -98,6 +111,11 @@ class PostgresEvidenceRestartTest {
         assertEquals(1, disclosure.message().position());
         assertTrue(MerkleTree.verify(disclosure.message(), disclosure.proof(),
                 restoredReceipt.receiptBody().requestMessagesMerkleRoot(), restoredReceipt.receiptBody().messageCountInRequest()));
+        UUID failedSubmissionId = UUID.fromString(Files.readString(checkpointDirectory.resolve("failed-submission-id")));
+        var failedSubmission = submissionRepository.findOutcome(failedSubmissionId);
+        assertEquals(ee.ut.proofofprompt.proof_of_prompt.blockchain.BlockchainSubmissionOutcome.Status.FAILED,
+                failedSubmission.submissionStatus());
+        assertEquals("Node offline", failedSubmission.explanation());
         Files.createFile(checkpointDirectory.resolve("verified-after-restart"));
     }
 }

@@ -1,0 +1,210 @@
+﻿[
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistrationServiceTest.previousAmbiguousAttemptIsReconciledWithoutSendingAgain",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistrationServiceTest.returnedReferenceSurvivesDatabaseFailureInTheResponse",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistrationServiceTest.ambiguousSendIsRetainedAsUnknown",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistryClientTest.rejectsWrongChainMissingCodeAndWrongPublisherBeforeSending",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistryClientTest.checksTheSpecificTransactionEventCanonicalBlockAndDepth",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistryClientTest.publishesStepTwoDigestAndChecksMinedState",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistryClientTest.existingRegistrationSkipsTransaction",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistryClientTest.rejectsRevertAndSuccessWithoutRegistration",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistryClientTest.distinguishesKnownPendingFromUnknownAndFailedTransactions",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.blockchain.StepEightEvaluationTest.measureAndCheckEvidence",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.rejectsSingleFieldSubstitution(String, String)[1]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.rejectsSingleFieldSubstitution(String, String)[2]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.rejectsSingleFieldSubstitution(String, String)[3]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.rejectsSingleFieldSubstitution(String, String)[4]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.rejectsSingleFieldSubstitution(String, String)[5]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.rejectsSingleFieldSubstitution(String, String)[6]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.rejectsSingleFieldSubstitution(String, String)[7]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.rejectsCorruptSignatureAndUntrustedKey",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.rejectsUnsupportedVersionAndAcceptanceStatus",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.matchesIndependentCanonicalBytesSignatureAndHash",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.RequestAcceptanceReceiptTest.verifiesExpectedRequestAndSelectiveDisclosureAfterCheckingSignature",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.crypto.StepOneTest.allProtocolChecks",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.persistence.AcceptedRequestEvidenceTest.restoreRequiresOriginalPositionsAndMessageContents",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.persistence.PostgresEvidenceRestartTest.restoreTheOriginalSignedReceiptAndDiscloseOneMessage",
+        "result":  "skipped"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.persistence.PostgresEvidenceRestartTest.saveOriginalEvidenceAndCheckTransactionBoundaries",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.ProofOfPromptApplicationTests.contextLoads",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.verification.DisclosurePackageVerifierTest.revealsOnlySelectedMessageAndChecksOriginalReceiptHash",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.verification.DisclosurePackageVerifierTest.detectsIndependentChangesBeforeContactingTheNode",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.verification.InvestigatorWebTest.servesVerifierAndChecksSignedPackagesWithoutDatabaseBeans",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.AutomaticSubmissionTest.bothBranchesStartAfterAcceptanceAndModelFailureDoesNotCancelSubmission",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.AutomaticSubmissionTest.blockchainFailureKeepsTheModelResponseAndAcceptanceFailureCallsNeitherService",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.malformedOrEmptyResponsesFail(String)[1]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.malformedOrEmptyResponsesFail(String)[2]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.malformedOrEmptyResponsesFail(String)[3]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.malformedOrEmptyResponsesFail(String)[4]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.malformedOrEmptyResponsesFail(String)[5]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.malformedOrEmptyResponsesFail(String)[6]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.malformedOrEmptyResponsesFail(String)[7]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.reportsHttpFailureWithoutEchoingProviderData",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.handlesTimeoutsAndNetworkFailures",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.GroqChatClientTest.readsOnlyAssistantContent",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.PostgresModelWorkflowTest.checksCommittedEvidenceAtTheProviderAndAfterTheCall(int)[1]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.PostgresModelWorkflowTest.checksCommittedEvidenceAtTheProviderAndAfterTheCall(int)[2]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.PostgresModelWorkflowTest.rollbackDuringMessageInsertPreventsTheExternalCall",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.PostgresUserScenariosTest.requestReturnsBeforeMiningAndVerifierReportsPending",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.PostgresUserScenariosTest.submitExportVerifyWithRealRegistry(boolean)[1]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.PostgresUserScenariosTest.submitExportVerifyWithRealRegistry(boolean)[2]",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.PostgresUserScenariosTest.nodeFailureIsDurableAndDoesNotLoseAcceptance",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.RequestProcessingServiceTest.doesNotCallModelIfAcceptanceFails",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.RequestProcessingServiceTest.returnsOriginalReceiptEvenWhenRecordingTheFinalOutcomeFails",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.RequestSubmissionControllerTest.declaresUtf8AndPreservesRussianModelResponse",
+        "result":  "passed"
+    },
+    {
+        "test":  "ee.ut.proofofprompt.proof_of_prompt.workflow.RequestSubmissionControllerTest.operatorSubmitsOnlyTextAndReceivesTheSignedReceiptOnFailure",
+        "result":  "passed"
+    }
+]

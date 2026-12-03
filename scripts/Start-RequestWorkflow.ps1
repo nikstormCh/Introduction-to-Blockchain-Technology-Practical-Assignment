@@ -11,6 +11,12 @@ function Read-LocalSecret([string]$label) {
     return [System.Net.NetworkCredential]::new('', $secret).Password
 }
 
+foreach ($setting in @('PROOF_BLOCKCHAIN_REGISTRY_ADDRESS', 'PROOF_BLOCKCHAIN_PUBLISHER_ADDRESS')) {
+    if (-not [Environment]::GetEnvironmentVariable($setting)) {
+        throw "Set $setting before starting the request workflow. See docs/step7/README-ru.md."
+    }
+}
+
 Push-Location $repositoryRoot
 try {
     if (-not $env:PROOF_SIGNING_KEYSTORE) {
@@ -37,7 +43,7 @@ try {
     }
     if (-not $env:PROOF_DATABASE_PASSWORD) { $env:PROOF_DATABASE_PASSWORD = Read-LocalSecret 'Password for the application database role' }
     if (-not $env:GROQ_API_KEY) { $env:GROQ_API_KEY = Read-LocalSecret 'Groq API key' }
-    & .\mvnw.cmd '-Dspring-boot.run.profiles=model-request' spring-boot:run
+    & .\mvnw.cmd '-Dspring-boot.run.main-class=ee.ut.proofofprompt.proof_of_prompt.ProofOfPromptApplication' '-Dspring-boot.run.profiles=model-request' spring-boot:run
     if ($LASTEXITCODE -ne 0) { throw 'Application startup or execution failed.' }
 } finally {
     Pop-Location

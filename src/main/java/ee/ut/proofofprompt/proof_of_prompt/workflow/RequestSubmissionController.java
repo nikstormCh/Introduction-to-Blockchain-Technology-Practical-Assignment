@@ -42,7 +42,7 @@ public class RequestSubmissionController {
     @ExceptionHandler({DataAccessException.class, TransactionException.class})
     @ResponseStatus(HttpStatus.SERVICE_UNAVAILABLE)
     public ObjectNode evidenceStorageUnavailable() {
-        return jsonMapper.createObjectNode().put("error", "Could not confirm acceptance in PostgreSQL. No model call was made.");
+        return jsonMapper.createObjectNode().put("error", "Could not confirm acceptance in PostgreSQL. No external call was made.");
     }
 
     @PostMapping(path = "/api/requests", consumes = "application/json", produces = "application/json;charset=UTF-8")
@@ -71,6 +71,7 @@ public class RequestSubmissionController {
         result.set("signedReceipt", jsonMapper.readTree(CanonicalReceiptEncoder.encodeSignedReceipt(signedReceipt)));
         result.set("modelExecution", jsonMapper.valueToTree(processedRequest.modelExecution()));
         result.put("modelOutcomeSaved", processedRequest.modelOutcomeSaved());
+        result.set("blockchainSubmission", jsonMapper.valueToTree(processedRequest.blockchainSubmission()));
         return result;
     }
 }

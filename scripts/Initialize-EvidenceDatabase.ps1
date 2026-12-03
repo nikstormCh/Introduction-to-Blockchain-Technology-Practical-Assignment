@@ -20,3 +20,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Could not install the evidence schema.' }
 if ($LASTEXITCODE -ne 0) { throw 'Application role setup failed. Inspect the last successful command before resuming.' }
 & $client @clientArgs -d proof_of_prompt -v 'app_role=proof_of_prompt_app' -f (Join-Path $PSScriptRoot '../src/main/resources/db/step4-model-executions.sql')
 if ($LASTEXITCODE -ne 0) { throw 'Model execution schema setup failed.' }
+& $client @clientArgs -d proof_of_prompt -v 'app_role=proof_of_prompt_app' -f (Join-Path $PSScriptRoot '../src/main/resources/db/step6-blockchain-references.sql')
+if ($LASTEXITCODE -ne 0) { throw 'Blockchain reference schema setup failed.' }
+& $client @clientArgs -d proof_of_prompt -v 'app_role=proof_of_prompt_app' -f (Join-Path $PSScriptRoot '../src/main/resources/db/step7-blockchain-submissions.sql')
+if ($LASTEXITCODE -ne 0) { throw 'Blockchain submission schema setup failed.' }

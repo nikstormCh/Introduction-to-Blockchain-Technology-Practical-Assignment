@@ -1,0 +1,13 @@
+﻿{
+    "restoredAfterRestart":  true,
+    "beforeRegistration":  {
+                               "status":  "ERROR",
+                               "checkedAtUtc":  "2026-12-02T14:50:33.155457800Z",
+                               "explanation":  "Signature, request and message verified. No blockchain reference available"
+                           },
+    "confirmedWithDatabaseStopped":  {
+                                         "status":  "VALID",
+                                         "checkedAtUtc":  "2026-12-02T14:50:33.921524900Z",
+                                         "explanation":  "Signed acceptance and message inclusion verified. Receipt registration confirmed (2/1)"
+                                     }
+}

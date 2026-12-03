@@ -1,0 +1,22 @@
+﻿{
+    "startedUtc":  "2026-12-02T14:48:43.0920043Z",
+    "os":  "Microsoft Windows NT 10.0.26300.0",
+    "cpu":  "AMD Ryzen 7 5800H with Radeon Graphics",
+    "logicalProcessors":  16,
+    "java":  "21.0.10.0",
+    "node":  "v24.22.1",
+    "hardhat":  "3.21.2",
+    "postgres":  "postgres (PostgreSQL) 18.0",
+    "chainId":  31337,
+    "registry":  "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+    "deployment":  "0x3a3d21fe94a6bddfd4243be4221c226703c07164bdea5f6ac4c6127f62971b5d",
+    "publisher":  "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "confirmations":  1,
+    "automine":  true,
+    "warmups":  5,
+    "repetitions":  30,
+    "liveDemoOnly":  false,
+    "gitHead":  "5399b766c10cc10134ef4a9290d91b071f86a55d",
+    "solidity":  "0.8.34",
+    "registrySourceSha256":  "E0EFD2C57449BF83C70E4DFD5B9AA36A38120005FD36D85283D345BA78E26105"
+}

@@ -1,0 +1,5 @@
+{
+  "status": "INVALID",
+  "checkedAtUtc": "2026-12-02T14:50:37.664540500Z",
+  "explanation": "Message or Merkle proof does not match the signed request"
+}

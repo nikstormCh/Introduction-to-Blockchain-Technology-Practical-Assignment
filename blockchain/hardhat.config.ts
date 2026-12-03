@@ -20,6 +20,12 @@ export default defineConfig({
     },
   },
   networks: {
+    localhost: {
+      type: "http",
+      chainType: "l1",
+      url: process.env.PROOF_BLOCKCHAIN_RPC_URL ?? "http://127.0.0.1:8545",
+      chainId: Number(process.env.PROOF_BLOCKCHAIN_CHAIN_ID ?? 31337),
+    },
     hardhatMainnet: {
       type: "edr-simulated",
       chainType: "l1",

@@ -1,0 +1,31 @@
+{
+  "acceptedRequestId": "cdfac6ad-5d24-45e2-842d-d7eb6710a809",
+  "signedReceipt": {
+    "acceptedRequestId": "cdfac6ad-5d24-45e2-842d-d7eb6710a809",
+    "messageCountInRequest": 2,
+    "receiptId": "87257039-8640-4e83-99d1-37b5bdb779d8",
+    "receiptProtocolVersion": 1,
+    "receiptSignatureBase64": "kggYtNhjl7yswgs/N9kocEJrS5m4KY3Uth6xnUcZzhS/EhZAwa2qtV458R59zq9kDvaubgpZQYm1B9Dcz7pTDw==",
+    "receiptSigningKeyId": "7787c218ed745d161fb2944671f2455d2c6de9a98b573192c6b07a1d0b41a96e",
+    "requestAcceptanceStatus": "ACCEPTED",
+    "requestAcceptedAtUtc": "2026-12-02T14:50:19.071579200Z",
+    "requestMessagesMerkleRoot": "af2495820dbeb37e27454f0b884ef8839fb5c12104c8029770cea0a5fab2a882",
+    "selectedModelId": "local-web-fixture"
+  },
+  "modelExecution": {
+    "executionStatus": "SUCCEEDED",
+    "modelResponse": "Controlled local response",
+    "failureDescription": null
+  },
+  "modelOutcomeSaved": true,
+  "blockchainSubmission": {
+    "submissionStatus": "SUBMITTED",
+    "reference": {
+      "chainId": 31337,
+      "registryAddress": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+      "transactionHash": "0x7e629e1ad3e4b29c461805ef6a5eaf0d81612cbc1dbae18ccb5f9d01007d3ec1"
+    },
+    "explanation": "Transaction reference obtained; check confirmation separately",
+    "outcomeSaved": true
+  }
+}

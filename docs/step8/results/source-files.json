@@ -1,0 +1,406 @@
+﻿[
+    {
+        "path":  ".mvn/wrapper/maven-wrapper.properties",
+        "sha256":  "E475C49E0CB54793FEF372F979672F56BFE7D272B981AD6F5EBD5E50E08EE1DD"
+    },
+    {
+        "path":  "blockchain/contracts/ReceiptRegistry.sol",
+        "sha256":  "E0EFD2C57449BF83C70E4DFD5B9AA36A38120005FD36D85283D345BA78E26105"
+    },
+    {
+        "path":  "blockchain/hardhat.config.ts",
+        "sha256":  "820966B8441FC9D8E4305FFD01B425936DBCAFA2A05FA869E5A00BFFACCC1C5C"
+    },
+    {
+        "path":  "blockchain/package-lock.json",
+        "sha256":  "395BE509E89DAD93656544C0ACDE88BA1FDED2FF9A8F733BE8B34DDF3068DAD8"
+    },
+    {
+        "path":  "blockchain/test/ReceiptRegistry.ts",
+        "sha256":  "6CE63F5DCD76397CA6B8493B2FBA8CD9FE8F334E682A978DDF8DECC4592C44F7"
+    },
+    {
+        "path":  "pom.xml",
+        "sha256":  "CC818B88AA318BF638E87B5017A95BA9FA2804AB80004A080E800B4BCE5BB3E3"
+    },
+    {
+        "path":  "scripts/Initialize-EvidenceDatabase.ps1",
+        "sha256":  "811618167E69375747364F5A333565535AC5316FCDAD55839AD10F31B287099D"
+    },
+    {
+        "path":  "scripts/Invoke-Step8WebDemo.ps1",
+        "sha256":  "C03B2FA2A87E92F9B1E9C0992593E42C46530B67E93E9574CE01806801291478"
+    },
+    {
+        "path":  "scripts/Prepare-Step6.ps1",
+        "sha256":  "4AB0C1FF1BF4E701E8E7A09D908461A8B71248E829CA33C05C3E0D0C928D2367"
+    },
+    {
+        "path":  "scripts/Start-Investigator.ps1",
+        "sha256":  "698CB067610625BCB2C4BAA231C418A4C24BF50771BC48F27DB47EF3BDEAF48D"
+    },
+    {
+        "path":  "scripts/Start-RequestWorkflow.ps1",
+        "sha256":  "B0A543E37EC45FEB70723E8E9704F25D2E5F2C07CE259A5901F8BAA5E1360994"
+    },
+    {
+        "path":  "scripts/Start-Step8Evaluation.ps1",
+        "sha256":  "8028576F7DBC36428B1352F148933B9857359D24362F754290BDA6FA68A6055F"
+    },
+    {
+        "path":  "scripts/step8-web-demo.cjs",
+        "sha256":  "2F307D128D8F5596247BDE8E6A74E60552C225E258F974B52F3325C0E8B2EE30"
+    },
+    {
+        "path":  "scripts/Test-PostgresEvidence.ps1",
+        "sha256":  "E22B1F09A1875646DE1F1DA0753055571A8FC3EC5BCC3C509473771BC021E182"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/BlockchainReference.java",
+        "sha256":  "E1096F2AD994EEF4C30AB386554C9CDC0BB92AAE76C74D93C0FA13E66D6BC78D"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/BlockchainRpcClient.java",
+        "sha256":  "2B9175851DDE188FEE1B3546F37A99298E1ACD4F71C5817254D58CA4511121B6"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/BlockchainSubmissionOutcome.java",
+        "sha256":  "5756BDA7A02CA7F38EB0021786560502CE340C16D1E3C94358916163EBF43911"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/ReceiptRegistrationService.java",
+        "sha256":  "32FC3E527FC84EDA257F3B8A1972F88EC5D2150F20E192FA36BADC0E39B94754"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/ReceiptRegistrationVerifier.java",
+        "sha256":  "A80225D6B2AFC46208FF9374FBB93895BADFF853D4F0ED760C97DA52A28A929D"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/ReceiptRegistryClient.java",
+        "sha256":  "DFC20AB458049525B6BD603640E2BB706C678DCA9DB65031100DB9E3584F7BF9"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/ReceiptSubmissionUncertainException.java",
+        "sha256":  "6D8F739D0475607D8C77728E9F6AF7D0C95F09AF9B6BE847757C0E2CC9586E32"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/RegisterReceiptCommand.java",
+        "sha256":  "07A33340006EA594EFB376B7AD011DCB37343E9FFB2DF30E8D29DD311BE3213F"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/CanonicalMessage.java",
+        "sha256":  "880EBF219F4504528C3D3758642CE677E713E9EBB8A435FECC57DF76A5EA2E48"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/CanonicalReceiptEncoder.java",
+        "sha256":  "32AB2B060C5A975E26EC3EC68B0E7DFE9F356AAFD2133B831CDA265AE482C9F8"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/CommitmentService.java",
+        "sha256":  "44575FD608EEFC1E46A3DF86F15D45D2730B15B30F6BC3AE6755B33C5EBA5480"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/CommittedRequest.java",
+        "sha256":  "365D3E30CF0C88FD240738D511906B3B9F06A8887678A9DFF6FD0D2C64A268CA"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/Disclosure.java",
+        "sha256":  "43C766116F2B64FCE83E14F9FA890F7806B4A61D7CB7745D0B2537A5CBBE4DBC"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/Hashing.java",
+        "sha256":  "8239C6AEA9A445E3DD71D93154C22B761E91CAE6911D1958C7E8C8EAF5ADEEE9"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/InputMessage.java",
+        "sha256":  "7DA277840AA98434F1247E44315B6E68B9BECA187746195348A480F38B591535"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/MerkleNode.java",
+        "sha256":  "584A36EC9A8ECFBC07C94496DD584D173DEBE0C239777C42C959C1C91C65F8C9"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/MerkleProof.java",
+        "sha256":  "0833FC360ADC1F14E27D74B2D853E725A3C2307C8D37DB77E650276F4E4A4FBD"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/MerkleTree.java",
+        "sha256":  "392823EBE2D4ADB9956E8115C221C752C7BC089FD2AC6BE7012F9EF98DD3338C"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/MessageRole.java",
+        "sha256":  "010718B26C25BECD64E2AE09BB7FAC800F0A35BD543A830CA624FAFB9FB0E310"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/PromptMessage.java",
+        "sha256":  "2376AC1108CE5BC812E1A7BBD94F3F58ED2AEA9BCEB0F3D33F7523489CEB9F45"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/ProofStep.java",
+        "sha256":  "69E1C4A0763E7C21A8F9A173957D8C52A577EDF0346BF9839D743A0E27E8D228"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/ReceiptSignatureVerifier.java",
+        "sha256":  "6B7A58B3541D4FA91E05C13FCE601287883AD637C6927A8F2732EB0DA803C0A7"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/RequestAcceptanceReceiptBody.java",
+        "sha256":  "6D198FD6F289E9C30D9F56708EA6A67F3CA58C543B8083F3605A97DA43376E45"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/RequestAcceptanceReceiptIssuer.java",
+        "sha256":  "878D0DED1F30D16F01C039F4241165B328231BF3403CB5E6E395A3DED1DCDC4B"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/RequestAcceptanceStatus.java",
+        "sha256":  "E1E54623070716EE04FBFCFBE2C10ABE651493348AC6947DECAB1CA8AAE3D106"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/SiblingSide.java",
+        "sha256":  "79C1453E838FAA536EFD7CF79B2FAF89AF6708BAEEC5967DE9C025037D0BA839"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/SignedReceiptHasher.java",
+        "sha256":  "66E5EA2919775965FE6FEA3FDB40B58FC043EA0C134432EE825D6CF5CCF2C516"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/crypto/SignedRequestAcceptanceReceipt.java",
+        "sha256":  "2654EA63474F3F434B89E16E69A67160B341F1371F993A7626D0A5814304794C"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/demos/Demo.java",
+        "sha256":  "06A42A76096485D7B88C11CE2E956CFB8D8AB542AC7A71AE45C04AD5B5B75C50"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/demos/GroqRequestDemo.java",
+        "sha256":  "A4E4AACA85FD155A5D839D111AB35637B940EA870EFE6627C87878918DCDC905"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/demos/LocalRateLimitExample.java",
+        "sha256":  "9CCD5572C660AB57D2CE35CC49B008C5544F2DFF15F0C68D900E1DD89F938E67"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/demos/PostgresEvidenceDemo.java",
+        "sha256":  "63937F83EBB09835843A830C9BA8115BBE39DA96D77218006F3DFBD94A2DF1F0"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/demos/ReceiptDemo.java",
+        "sha256":  "9C23C10B7B7EA737C4BE369A19A61BCD1C975A7C3853C4A7519FE498CD263E6B"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/persistence/AcceptedRequestEvidence.java",
+        "sha256":  "E2F2769993152271F98DA967B72061C8116A7871E79EED83E588F76D9F12AC1E"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/persistence/AcceptedRequestEvidenceRepository.java",
+        "sha256":  "35B66D0EA0A688CD77F6604B6D7F6DEE05D9612251004EFDF72DF7559D9C24F6"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/persistence/BlockchainReferenceRepository.java",
+        "sha256":  "DBC2E2C90F40920F22637B94824BE79512A4180EEF0A9E72F22595C18B810CBE"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/persistence/BlockchainSubmissionRepository.java",
+        "sha256":  "3E4D3883652BD38730C5152FD511DA111E099DFD3396EEDBB1359331B4823B91"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/ProofOfPromptApplication.java",
+        "sha256":  "8A3EFF801B6610452ED436598BB5ED4E250DBD2DA7899AA3045AABA3D3C8C6CB"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/web/DisclosureController.java",
+        "sha256":  "681AC84A680D9143B72ED466427476DA41681CFF69F61B7E120C955AEA80EE1B"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/web/WebErrorHandler.java",
+        "sha256":  "CD8443AAA51C33CE54CE2120B98E5ED0F66115EB24095E991D1DB06C89BC1594"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/web/VerificationController.java",
+        "sha256":  "84A10DD15667B43C683C50AAD1AFD5CD63D4D42053C2DF250F48E5E82A9857BE"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/verification/DisclosurePackage.java",
+        "sha256":  "DA7DBFADED09B5C48E7A3BD9D9211814377EA298BEB757EA8EB8B5CBC07E5569"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/verification/DisclosurePackageJson.java",
+        "sha256":  "1D2A7158E07D981CB9B972254489D42442E42230BA4743BC71965577736A3BF3"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/verification/DisclosurePackageVerifier.java",
+        "sha256":  "8B2DCD24572CAE15665190F17297254121EB455A5875F8558F5AC83519A51732"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/verification/ExportDisclosureCommand.java",
+        "sha256":  "8E4DF0EFA2AFF1690EDD3B581EDFD01F8D82D0DD349D0972B6FD343CE747E337"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/verification/InvestigatorApplication.java",
+        "sha256":  "16EBF9F8F40FE1B46646AD8486E6AF3D5563BF54229BFC092058A85C8A29F999"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/verification/TrustedReceiptKey.java",
+        "sha256":  "C0C731212E2ACD0E2196A21A26D791C7A68045F11A65E8D20CD1FE8F7B8DCA4E"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/verification/VerificationResult.java",
+        "sha256":  "394F903BBE300E3F1467E032200F39ECEB4888225F26308EB75E4BA92FC4345C"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/verification/VerifyDisclosureCommand.java",
+        "sha256":  "E68E3B955B7726A459B04E7FE5A9E0B79E95B267EAE5657ABA8CF470F071ADA1"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/workflow/GroqChatClient.java",
+        "sha256":  "5869ACB9F812ADB00D7918463A9C1DEF186019FEC7153D8761F08AF99016213B"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/workflow/ModelExecutionOutcome.java",
+        "sha256":  "581DBD14D51A72468AE1B7C00A192F2D3D7369B41441F11F7CDCB21941F52498"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/workflow/ModelExecutionRepository.java",
+        "sha256":  "7C70C1E059F271BBD5E1C8842F665BF3A0FB1E6A358C7575F57394E026784062"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/workflow/ModelExecutionStatus.java",
+        "sha256":  "EBF4EEBBDF42D4CEB3F8DE7F492EF925AFF144717293F14DC7BCD8AAE0D1D5A8"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/workflow/ProcessedRequest.java",
+        "sha256":  "A5947464CF1F989FFAB252364CEB2A4820767BB3892AA6243C01868056038EE3"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/workflow/RequestProcessingService.java",
+        "sha256":  "1E85C1E2391120B3F9D1717AC0E90E8A5DFEAF40E2F0547B233B63FA98C954DE"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/workflow/RequestSubmissionController.java",
+        "sha256":  "9C50FEE85F075E14A97612259BE1C28A56117A054ECDA528FD64D40E040FF97F"
+    },
+    {
+        "path":  "src/main/java/ee/ut/proofofprompt/proof_of_prompt/workflow/RequestWorkflowConfiguration.java",
+        "sha256":  "928319B382BD628CA8FFEE91611A764C5811CDEB66BD904A10F1070BD9299576"
+    },
+    {
+        "path":  "src/main/resources/application.properties",
+        "sha256":  "82C353CEB249D9341561A2D1128671AEC8A2E3C84220AD9A6D8024ED944E1007"
+    },
+    {
+        "path":  "src/main/resources/application-investigator.properties",
+        "sha256":  "7ACA8AFAB7D6B8EA540FD13DE0F0841A79FB87C8A3F3F7C442A51B6DD6C3917C"
+    },
+    {
+        "path":  "src/main/resources/application-model-request.properties",
+        "sha256":  "69B991E3A82F7569A296ABB92874CEE9482727C15B90FDEF2C9575E1E856D43E"
+    },
+    {
+        "path":  "src/main/resources/db/step3-evidence.sql",
+        "sha256":  "592250F35F236851E722C01601C7889DF9F286B5297524AF6ABDB00391B63D72"
+    },
+    {
+        "path":  "src/main/resources/db/step4-model-executions.sql",
+        "sha256":  "AE5EF63A2373B669E3F3517F99C444C3FCD620551F0783EF24CFD947E1F5DA78"
+    },
+    {
+        "path":  "src/main/resources/db/step6-blockchain-references.sql",
+        "sha256":  "85045D17B9189C145C54005AF66CCE5A5914C545FB53597366B6E1128C35F0AC"
+    },
+    {
+        "path":  "src/main/resources/db/step7-blockchain-submissions.sql",
+        "sha256":  "D01C305B52DB47D32F454FF1470DD9809A23217A466D461437358E9B3B7090DB"
+    },
+    {
+        "path":  "src/main/resources/static/index.html",
+        "sha256":  "BF52307C9CDBA1CA6D07ECD79E94E5C36D5D504D3A17F49349FA706336D83E8E"
+    },
+    {
+        "path":  "src/main/resources/static/interface.js",
+        "sha256":  "B0BC47ECEB5AD017ACACE3DE191F99EB8CF7D3A5E15BBDE8474B8125D0563B3D"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/ReceiptRegistrationServiceTest.java",
+        "sha256":  "04C17D1E36485C652A5FAE39C978C10BB60E95585257DEFC52D574325DDBCE34"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/ReceiptRegistryClientTest.java",
+        "sha256":  "D9C902C3A4F3C8A0A97F103D71C3E35DBD365DE3DDD57188EB4928F0018A8BC8"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/blockchain/StepEightEvaluationTest.java",
+        "sha256":  "5FB4EB41D3B616E8974AAEECFBEB7521816643EF4845D7EE8AE559BAFF2FF22A"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/crypto/CoreTests.java",
+        "sha256":  "ED557A44D316D1E4D371D59684B14960B774E941DE82D6A0F193AB96707ACE9F"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/crypto/RequestAcceptanceReceiptTest.java",
+        "sha256":  "A7E472B5EA943A410F65FBE2E6BE4E3224524C3A855B05C3F523E865D4D4AFD6"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/crypto/StepOneTest.java",
+        "sha256":  "6BE7B8036B56DE0D944FC2953A11E076FFCCCEF776BD735228527904C4D50578"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/persistence/AcceptedRequestEvidenceTest.java",
+        "sha256":  "8CEDDAD9C8E5931986A8C046E4CD1A9DC543553A820BDE5843CD458EB2E25987"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/persistence/PostgresEvidenceRestartTest.java",
+        "sha256":  "9E6821C558FFAF5E1372A2895DC0DC1E3C6D9FCF6D70B7CBAC898F96B07E81E9"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/ProofOfPromptApplicationTests.java",
+        "sha256":  "5DEE094344C04F59EACB011110FF76F12EEEA2D3BCA4165D062906B8D6C427D0"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/verification/DisclosurePackageVerifierTest.java",
+        "sha256":  "560373D092BC36B381C21FB1AD6B652A0266179EE7AD97A6C795B6BCD42A7010"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/verification/InvestigatorWebTest.java",
+        "sha256":  "68AD0E116D413FB69CD7EE394A3549A87B21DFD7E3657B52BD93D5EF17503F4A"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/workflow/AutomaticSubmissionTest.java",
+        "sha256":  "2F99150219CCD43B0E8B63A0551C57DCE293BB51E60C70DE9884F068440D7F81"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/workflow/GroqChatClientTest.java",
+        "sha256":  "61437B5675708209BE5665AD1CC675BA314671B5748B042A99DC28039A96D551"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/workflow/PostgresModelWorkflowTest.java",
+        "sha256":  "C33292CE4485107B764C63211D8A27B5CC6C0ACDB07B0D44B1ECC3246515D2DD"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/workflow/PostgresUserScenariosTest.java",
+        "sha256":  "D699A000B04933F977DB747963CD3B159DF205FDD94A58E58C8A0984939A9B1E"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/workflow/RequestProcessingServiceTest.java",
+        "sha256":  "AED6AEB59FE7FED09369EA3A3FAC17622D7844C63927570ED299B5FC83AE7BAA"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/workflow/RequestSubmissionControllerTest.java",
+        "sha256":  "66C3C5A5415A0023A4B8DB0F0C2B69A18121B7FAD806720117D4C56CE33FDF9D"
+    },
+    {
+        "path":  "src/test/java/ee/ut/proofofprompt/proof_of_prompt/workflow/StepEightOperator.java",
+        "sha256":  "7936BFCCB9CFBE495C60BE2A10D10813F66C6B8A9C5E62AD7BF272EE1D5368C1"
+    },
+    {
+        "path":  "src/test/resources/step1-test-vectors.properties",
+        "sha256":  "8CC79FA1A0C6547BF2E612B42214E2AB0B089257F1C31518FBC40E789D7058EE"
+    },
+    {
+        "path":  "src/test/resources/step2-receipt-body.json",
+        "sha256":  "7300B9693B8F5AEBF539A57FC1AB367590A7DE9B28A9E30B3A0DBAF537C7F587"
+    },
+    {
+        "path":  "src/test/resources/step2-signed-receipt.json",
+        "sha256":  "724863333CBFFFC41ACBAC97AF8AB97D804795C297AC971A39C683E8F826E2A0"
+    }
+]

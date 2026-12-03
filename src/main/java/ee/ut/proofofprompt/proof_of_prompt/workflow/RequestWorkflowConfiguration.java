@@ -18,6 +18,11 @@ import java.security.MessageDigest;
 import java.security.interfaces.EdECPrivateKey;
 import java.time.Clock;
 import java.time.Duration;
+import ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistryClient;
+import ee.ut.proofofprompt.proof_of_prompt.blockchain.ReceiptRegistrationService;
+import java.math.BigInteger;
+import java.util.concurrent.Executors;
+import java.util.concurrent.ExecutorService;
 import java.util.Arrays;
 import java.util.HexFormat;
 
@@ -47,13 +52,29 @@ public class RequestWorkflowConfiguration {
         return HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(10)).build();
     }
 
+    @Bean(destroyMethod = "close")
+    ExecutorService externalCalls() {
+        return Executors.newVirtualThreadPerTaskExecutor();
+    }
+
+    @Bean
+    ReceiptRegistryClient receiptRegistryClient(HttpClient groqHttpTransport, JsonMapper jsonMapper,
+            @Value("${PROOF_BLOCKCHAIN_RPC_URL:http://127.0.0.1:8545}") URI endpoint,
+            @Value("${PROOF_BLOCKCHAIN_CHAIN_ID:31337}") BigInteger chainId,
+            @Value("${PROOF_BLOCKCHAIN_REGISTRY_ADDRESS}") String registry,
+            @Value("${PROOF_BLOCKCHAIN_PUBLISHER_ADDRESS}") String publisher) {
+        return new ReceiptRegistryClient(groqHttpTransport, jsonMapper, endpoint, chainId, registry, publisher);
+    }
+
     @Bean
     RequestProcessingService requestProcessingService(RequestAcceptanceReceiptIssuer receiptIssuer,
             AcceptedRequestEvidenceRepository evidenceRepository, ModelExecutionRepository executionRepository,
             HttpClient groqHttpTransport, JsonMapper jsonMapper, @Value("${proof.groq.api-key}") String apiKey,
-            @Value("${proof.groq.model}") String selectedModelId) {
+            @Value("${proof.groq.model}") String selectedModelId,
+            ReceiptRegistrationService registrationService, ReceiptRegistryClient registryClient, ExecutorService externalCalls) {
         var groqClient = new GroqChatClient(groqHttpTransport, URI.create("https://api.groq.com/openai/v1/chat/completions"),
                 apiKey, jsonMapper);
-        return new RequestProcessingService(receiptIssuer, evidenceRepository, groqClient, executionRepository, selectedModelId);
+        return new RequestProcessingService(receiptIssuer, evidenceRepository, groqClient, executionRepository, selectedModelId,
+                registrationService, registryClient, externalCalls);
     }
 }

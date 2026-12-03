@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proof-of-Prompt</title>
+  <script src="/interface.js" defer></script>
+</head>
+<body>
+  <h1>Proof-of-Prompt</h1>
+  <p id="mode" role="status">Loading settings…</p>
+  <p>The receipt confirms that the service accepted the request. It does not establish whether the model ran the request or followed the instructions.</p>
+
+  <section id="operator" hidden>
+    <fieldset>
+      <legend>Submit request</legend>
+      <form id="request-form">
+        <p><label for="request-text">Request text</label><br>
+          <textarea id="request-text" name="text" rows="5" cols="60" required></textarea></p>
+        <button type="submit">Submit request</button>
+      </form>
+      <pre id="request-result" role="status"></pre>
+      <details id="receipt-details" hidden><summary>Signed receipt</summary><pre id="receipt"></pre></details>
+    </fieldset>
+
+    <fieldset>
+      <legend>Disclose a message</legend>
+      <form id="lookup-form">
+        <p><label for="request-id">Accepted request ID</label><br>
+          <input id="request-id" name="requestId" size="40" required></p>
+        <button type="submit">Load request</button>
+      </form>
+      <pre id="lookup-result" role="status"></pre>
+      <form id="disclosure-form" hidden>
+        <p><label for="message-position">Message (positions start at 0)</label><br>
+          <select id="message-position" required></select></p>
+        <p>The package discloses the full text and random value of the selected message.</p>
+        <button type="submit">Download JSON package</button>
+      </form>
+      <pre id="disclosure-result" role="status"></pre>
+    </fieldset>
+  </section>
+
+  <fieldset>
+    <legend>Verify package</legend>
+    <p id="registry-settings"></p>
+    <p>Obtain the expected request ID and the trusted signer certificate independently of the package. Verify the package again to check for new confirmations.</p>
+    <form id="verification-form" enctype="multipart/form-data">
+      <p><label for="package-file">JSON package</label><br>
+        <input id="package-file" name="package" type="file" accept=".json,application/json" required></p>
+      <p><label for="expected-id">Expected request ID</label><br>
+        <input id="expected-id" name="expectedRequestId" size="40" required></p>
+      <p><label for="certificate-file">Trusted signer certificate (PEM or DER) or public key (DER)</label><br>
+        <input id="certificate-file" name="certificate" type="file" accept=".pem,.der,.cer,.crt,.pub" required></p>
+      <button type="submit">Verify package</button>
+    </form>
+    <pre id="verification-result" role="status"></pre>
+  </fieldset>
+</body>
+</html>

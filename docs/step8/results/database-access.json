@@ -1,0 +1,5 @@
+﻿{
+    "appRoleCanRead":  true,
+    "unprivilegedRoleCanRead":  false,
+    "relation":  "proof_of_prompt.request_messages"
+}

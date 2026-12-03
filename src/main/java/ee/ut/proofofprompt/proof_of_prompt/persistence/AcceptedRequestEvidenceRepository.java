@@ -63,15 +63,19 @@ public class AcceptedRequestEvidenceRepository {
                 receiptBody.acceptedRequestId());
     }
 
-    @Transactional(readOnly = true, isolation = Isolation.REPEATABLE_READ)
-    public Optional<AcceptedRequestEvidence> findAcceptedRequestEvidence(UUID acceptedRequestId) {
-        List<SignedRequestAcceptanceReceipt> receipts = database.query("""
+    public Optional<SignedRequestAcceptanceReceipt> findSignedReceipt(UUID acceptedRequestId) {
+        return database.query("""
                 SELECT accepted_request_id, receipt_id, receipt_protocol_version, selected_model_id_utf8,
                        request_messages_merkle_root, message_count_in_request, request_acceptance_status,
                        request_accepted_at_utc, receipt_signing_key_id_utf8, receipt_signature
                 FROM proof_of_prompt.accepted_requests WHERE accepted_request_id = ?
-                """, (row, rowNumber) -> readSignedReceipt(row), acceptedRequestId);
-        if (receipts.isEmpty()) {
+                """, (row, rowNumber) -> readSignedReceipt(row), acceptedRequestId).stream().findFirst();
+    }
+
+    @Transactional(readOnly = true, isolation = Isolation.REPEATABLE_READ)
+    public Optional<AcceptedRequestEvidence> findAcceptedRequestEvidence(UUID acceptedRequestId) {
+        var receipt = findSignedReceipt(acceptedRequestId);
+        if (receipt.isEmpty()) {
             return Optional.empty();
         }
         List<PromptMessage> orderedMessages = database.query("""
@@ -83,7 +87,7 @@ public class AcceptedRequestEvidenceRepository {
                 acceptedRequestId);
 
         CommittedRequest restoredRequest = CommittedRequest.restore(acceptedRequestId, orderedMessages);
-        return Optional.of(new AcceptedRequestEvidence(restoredRequest, receipts.getFirst()));
+        return Optional.of(new AcceptedRequestEvidence(restoredRequest, receipt.orElseThrow()));
     }
 
     private static SignedRequestAcceptanceReceipt readSignedReceipt(ResultSet row) throws SQLException {
